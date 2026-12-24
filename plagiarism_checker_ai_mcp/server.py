@@ -5,7 +5,7 @@ import urllib.error as _meter_urlerr
 Plagiarism Checker AI MCP Server - Text similarity, style analysis, citation checking, and originality reports."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, time, hashlib, re, difflib, math
 from collections import defaultdict, Counter
